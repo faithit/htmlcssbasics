@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        h2{
+            color:blue;
+            text-align: center;
+        }
+        form{
+            width:300px;
+            margin:10px auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Registration form</h2>
+    <form>
+        <fieldset>
+            <legend>Personal information</legend>
+        <label for="fname">Fullname:</label>
+        <input type="text" id="fname" required><br><br>
+        <label for="email">Email Address</label>
+        <input type="email" id="email"><br><br>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone"><br><br>
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob"><br><br>
+        <label>Gender:</label><br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender"><br>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender"><br>
+        </fieldset>  
+        <fieldset>
+            <legend>Academic information</legend>
+        <label for="course">Course</label>
+        <select  id="course">
+            <option value="fullstack">Fullstack software development</option>
+            <option value="cyber">Cyber Security</option>
+            <option value="Datascience">Datascience</option>
+            <option value="AI">Artificial Intellegence</option>
+        </select><br>
+        <label for="file">upload file</label>
+        <input type="file" id="file" accept="image/*"><br>
+        <label for="terms">Accept terms and conditions</label>
+        <input type="checkbox" id="terms"><br>
+        </fieldset>
+        <input type="submit" value="REGISTER">
+
+    </form>
+    
+</body>
+</html>
